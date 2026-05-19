@@ -1,0 +1,49 @@
+.container{
+  background-color: rgb(200, 93, 93);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+
+
+}
+
+.container button{
+  padding: 20px;
+  font-size: 18px;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  width: 150px;
+
+}
+
+.popup{
+  background-color: #fff;
+  text-align: center;
+  padding: 30px;
+  width: 250px;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%,-50%) scale(0.5);
+ visibility: hidden;
+ transition: transform  0.4s ,top 0.4s;
+}
+
+.addStyle{
+  visibility: visible;
+    top: 50%;
+  transform: translate(-50%,-50%) scale(1);
+ 
+}
+.popup img{
+  margin-top: -50%;
+  width: 100px;
+
+}
+.popup button{
+  background-color: rgb(62, 172, 62);
+  color: #fff;
+}
